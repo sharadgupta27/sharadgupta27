@@ -23,7 +23,7 @@
 <g class="fade" style="animation-delay:0.20s">
 <rect x="40" y="100" width="175" height="115" rx="14" fill="#0B1428" stroke="#38BDF8" stroke-opacity=".55"/>
 <rect x="40" y="118" width="4" height="40" rx="2" fill="#38BDF8"/>
-<text x="62" y="162" font-size="46" font-weight="800" fill="#38BDF8">889</text>
+<text x="62" y="162" font-size="46" font-weight="800" fill="#38BDF8">890</text>
 <text x="62" y="192" font-size="14" class="m" letter-spacing="1">citations</text>
 </g>
 <g class="fade" style="animation-delay:0.35s">
@@ -88,12 +88,12 @@
 </linearGradient>
 <text x="810.0" y="252.6" font-size="12" font-weight="700" text-anchor="middle" class="t fade" style="animation-delay:1.58s">76</text>
 <text x="810.0" y="358" font-size="11.5" text-anchor="middle" class="m" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace">2022</text>
-<rect x="863.7" y="229.2" width="43.8" height="110.8" rx="5" fill="url(#bar5)" class="grow" style="animation-delay:0.90s"/>
+<rect x="863.7" y="230.2" width="43.8" height="109.8" rx="5" fill="url(#bar5)" class="grow" style="animation-delay:0.90s"/>
 <linearGradient id="bar5" x1="0" y1="0" x2="0" y2="1">
 <stop offset="0" stop-color="#F97316"/>
 <stop offset="1" stop-color="#F97316" stop-opacity=".25"/>
 </linearGradient>
-<text x="885.6" y="221.2" font-size="12" font-weight="700" text-anchor="middle" class="t fade" style="animation-delay:1.70s">106</text>
+<text x="885.6" y="222.2" font-size="12" font-weight="700" text-anchor="middle" class="t fade" style="animation-delay:1.70s">105</text>
 <text x="885.6" y="358" font-size="11.5" text-anchor="middle" class="m" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace">2023</text>
 <rect x="939.2" y="164.4" width="43.8" height="175.6" rx="5" fill="url(#bar6)" class="grow" style="animation-delay:1.02s"/>
 <linearGradient id="bar6" x1="0" y1="0" x2="0" y2="1">
@@ -109,13 +109,13 @@
 </linearGradient>
 <text x="1036.7" y="112.5" font-size="12" font-weight="700" text-anchor="middle" class="t fade" style="animation-delay:1.94s">210</text>
 <text x="1036.7" y="358" font-size="11.5" text-anchor="middle" class="m" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace">2025</text>
-<rect x="1090.3" y="126.8" width="43.8" height="213.2" rx="5" fill="url(#bar8)" class="grow" style="animation-delay:1.26s"/>
+<rect x="1090.3" y="124.7" width="43.8" height="215.3" rx="5" fill="url(#bar8)" class="grow" style="animation-delay:1.26s"/>
 <linearGradient id="bar8" x1="0" y1="0" x2="0" y2="1">
 <stop offset="0" stop-color="#7F1D1D"/>
 <stop offset="1" stop-color="#7F1D1D" stop-opacity=".25"/>
 </linearGradient>
-<text x="1112.2" y="118.8" font-size="12" font-weight="700" text-anchor="middle" class="t fade" style="animation-delay:2.06s">204</text>
+<text x="1112.2" y="116.7" font-size="12" font-weight="700" text-anchor="middle" class="t fade" style="animation-delay:2.06s">206</text>
 <text x="1112.2" y="358" font-size="11.5" text-anchor="middle" class="m" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace">2026*</text>
-<polyline points="507.8,337.9 583.3,334.5 658.9,322.9 734.4,310.6 810.0,290.6 885.6,262.8 961.1,218.7 1036.7,163.6 1112.2,110.0" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2" stroke-dasharray="5 4" class="fade" style="animation-delay:2s"/>
+<polyline points="507.8,337.9 583.3,334.5 658.9,323.0 734.4,310.6 810.0,290.7 885.6,263.2 961.1,219.1 1036.7,164.0 1112.2,110.0" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2" stroke-dasharray="5 4" class="fade" style="animation-delay:2s"/>
 <text x="1150" y="102" font-size="11" text-anchor="end" class="m">— — cumulative share   ·   *2026 to date</text>
 </svg>
